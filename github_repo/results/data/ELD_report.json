@@ -1,0 +1,94 @@
+{
+  "n_customers_raw": 370,
+  "dst": [
+    {
+      "date": "2011-03-27",
+      "kind": "spring",
+      "fixed_slots": [],
+      "ratio_to_prev_week_before_fix": 0.986,
+      "ratio_to_prev_week_after_fix": 0.986
+    },
+    {
+      "date": "2011-10-30",
+      "kind": "autumn",
+      "fixed_slots": [
+        "2011-10-30 01:00:00",
+        "2011-10-30 01:15:00",
+        "2011-10-30 01:30:00",
+        "2011-10-30 01:45:00"
+      ],
+      "ratio_to_prev_week_before_fix": 0.898,
+      "ratio_to_prev_week_after_fix": 0.449
+    },
+    {
+      "date": "2012-03-25",
+      "kind": "spring",
+      "fixed_slots": [],
+      "ratio_to_prev_week_before_fix": 0.037,
+      "ratio_to_prev_week_after_fix": 0.037
+    },
+    {
+      "date": "2012-10-28",
+      "kind": "autumn",
+      "fixed_slots": [
+        "2012-10-28 01:00:00",
+        "2012-10-28 01:15:00",
+        "2012-10-28 01:30:00",
+        "2012-10-28 01:45:00"
+      ],
+      "ratio_to_prev_week_before_fix": 1.985,
+      "ratio_to_prev_week_after_fix": 0.993
+    },
+    {
+      "date": "2013-03-31",
+      "kind": "spring",
+      "fixed_slots": [],
+      "ratio_to_prev_week_before_fix": 0.036,
+      "ratio_to_prev_week_after_fix": 0.036
+    },
+    {
+      "date": "2013-10-27",
+      "kind": "autumn",
+      "fixed_slots": [
+        "2013-10-27 01:00:00",
+        "2013-10-27 01:15:00",
+        "2013-10-27 01:30:00",
+        "2013-10-27 01:45:00"
+      ],
+      "ratio_to_prev_week_before_fix": 1.916,
+      "ratio_to_prev_week_after_fix": 0.958
+    },
+    {
+      "date": "2014-03-30",
+      "kind": "spring",
+      "fixed_slots": [],
+      "ratio_to_prev_week_before_fix": 0.004,
+      "ratio_to_prev_week_after_fix": 0.004
+    },
+    {
+      "date": "2014-10-26",
+      "kind": "autumn",
+      "fixed_slots": [
+        "2014-10-26 01:00:00",
+        "2014-10-26 01:15:00",
+        "2014-10-26 01:30:00",
+        "2014-10-26 01:45:00"
+      ],
+      "ratio_to_prev_week_before_fix": 1.876,
+      "ratio_to_prev_week_after_fix": 0.938
+    }
+  ],
+  "n_eligible": 314,
+  "chosen": [
+    "MT_031",
+    "MT_034",
+    "MT_036",
+    "MT_072",
+    "MT_168",
+    "MT_171",
+    "MT_246",
+    "MT_264",
+    "MT_283",
+    "MT_317"
+  ]
+}
